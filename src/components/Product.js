@@ -1,0 +1,12 @@
+const Product = ({ product }) => {
+  const { image, title, price, rating } = product;
+  return (
+    <div className="product">
+      <img src={image}></img>
+      <h1>{title}</h1>
+      <p>{rating.rate}ratings</p>
+      <p>price:{price}</p>
+    </div>
+  );
+};
+export default Product;

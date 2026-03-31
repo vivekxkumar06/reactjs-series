@@ -1,0 +1,2 @@
+const parentDiv=React.createElement("div",{id:"parent"},[React.createElement("div",{id:"container1"},[React.createElement("h1",{},"i am heading1"),React.createElement("h2",{},"i am heading2")]),React.createElement("div",{id:"container2"},[React.createElement("h1",{},"i am heading1"),React.createElement("h2",{},"i am heading2")])]),root=ReactDOM.createRoot(document.getElementById("root"));root.render(parentDiv);
+//# sourceMappingURL=REACT.dca784be.js.map
